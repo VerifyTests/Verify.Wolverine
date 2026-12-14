@@ -19,7 +19,7 @@ public class StreamResultTests
             });
     }
 
-    class Handler(IMessageBus context)
+    public class Handler(IMessageBus context)
     {
         public List<Response> Received { get; } = [];
 

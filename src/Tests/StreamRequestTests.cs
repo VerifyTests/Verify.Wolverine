@@ -17,7 +17,7 @@ public class StreamRequestTests
             });
     }
 
-    class Handler(IMessageBus context)
+    public class Handler(IMessageBus context)
     {
         public Task<Response> Handle(Message message) =>
             context.StreamAsync<Request, Response>(Requests(message));
